@@ -6,21 +6,17 @@
 трекер обновлений раздач ByXatab, мастер безопасного обновления игр, менеджер сохранений с облачным зеркалом, управление WebUI торрент-клиентов и встроенный ИИ-помощник.
 
 <p>
-  <a href="https://github.com/MorbiAngel/XatabGameHub/releases/latest">
-    <img src="https://img.shields.io/github/v/release/MorbiAngel/XatabGameHub?style=for-the-badge&logo=github&label=%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7&color=4F46E5" alt="Последний релиз" />
-  </a>
-  <a href="https://github.com/MorbiAngel/XatabGameHub/releases">
-    <img src="https://img.shields.io/github/downloads/MorbiAngel/XatabGameHub/total?style=for-the-badge&logo=windows&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&color=0EA5E9" alt="Всего скачиваний" />
-  </a>
-  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-2563EB?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 10/11 x64" />
+  <a href="https://github.com/MorbiAngel/XatabGameHub/releases/latest"><img src="https://img.shields.io/github/v/release/MorbiAngel/XatabGameHub?style=for-the-badge&logo=github&label=%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7&color=4F46E5" alt="Последний релиз" /></a>
+  <a href="https://github.com/MorbiAngel/XatabGameHub/releases/latest"><img src="https://img.shields.io/github/release-date/MorbiAngel/XatabGameHub?style=for-the-badge&label=%D0%9E%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE&color=0EA5E9" alt="Дата релиза" /></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-2563EB?style=for-the-badge" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/Portable-.NET%20%D0%B2%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD-10B981?style=for-the-badge" alt="Портативная сборка" />
 </p>
 
-**[⬇️ Скачать последнюю версию](https://github.com/MorbiAngel/XatabGameHub/releases/latest)** &nbsp;•&nbsp;
-**[✨ Возможности](#features)** &nbsp;•&nbsp;
-**[📦 Установка](#install)** &nbsp;•&nbsp;
-**[⌨️ Горячие клавиши](#hotkeys)** &nbsp;•&nbsp;
-**[❓ Частые вопросы](#faq)**
+**[⬇️&nbsp;Скачать](https://github.com/MorbiAngel/XatabGameHub/releases/latest)** &nbsp;•&nbsp;
+**[✨&nbsp;Возможности](#features)** &nbsp;•&nbsp;
+**[📦&nbsp;Установка](#install)** &nbsp;•&nbsp;
+**[⌨️&nbsp;Хоткеи](#hotkeys)** &nbsp;•&nbsp;
+**[❓&nbsp;FAQ](#faq)**
 
 </div>
 
